@@ -1,0 +1,8 @@
+streamlit
+xgboost
+shap
+pandas
+openpyxl
+matplotlib
+scikit-learn
+numpy

@@ -1,0 +1,7 @@
+*
+!streamlit_app.py
+!*.ipynb
+!*.xlsx
+!.gitignore
+!README.md
+!requirements.txt
